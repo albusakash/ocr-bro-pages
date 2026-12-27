@@ -1,0 +1,10 @@
+Chat app artwork from SVG Logos by Gil Barbara
+https://github.com/gilbarbara/logos
+
+AI artwork from Lobe Icons by LobeHub
+https://github.com/lobehub/lobe-icons
+MIT license in lobe-license.txt
+
+Product names and marks belong to their respective owners. They identify the tools discussed in the guide.
+
+Role icons by Lucide. See roles/LICENSE.txt for licence terms.
